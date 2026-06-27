@@ -1,0 +1,19 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# TF frame graphs
+frames_*.gv
+frames_*.pdf
+
+# Temporary files
+*.swp
+*.swo
